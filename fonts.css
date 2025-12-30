@@ -1,0 +1,12 @@
+@font-face {
+   font-family: "Eras Demi ITC";
+   src: url("fonts/Eras Demi ITC.woff") format("woff"), url("fonts/Eras Demi ITC.eot") format("embedded-opentype"), url("fonts/Eras Demi ITC.TTF") format("truetype"), url("fonts/Eras Demi ITC.svg") format("svg");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Eras Medium ITC";
+   src: url("fonts/Eras Medium ITC.woff") format("woff"), url("fonts/Eras Medium ITC.eot") format("embedded-opentype"), url("fonts/Eras Medium ITC.TTF") format("truetype"), url("fonts/Eras Medium ITC.svg") format("svg");
+   font-weight: normal;
+   font-style: normal;
+}
